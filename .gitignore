@@ -1,0 +1,33 @@
+# 环境变量
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# 数据（本地持久化，不入 git）
+data/
+
+# 知识库个人内容（可选择不公开）
+# knowledge/  # 取消注释则整个知识库不入 git
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# 日志
+*.log
